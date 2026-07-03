@@ -33,7 +33,7 @@ This tool takes **no parameters**.
 
 ## When to Use
 
-Use `get_current_time` **before** calling [`get_monthly_prayer_times`](get_monthly_prayer_times) whenever the query involves:
+Use `get_current_time` **before** calling [`get_monthly_prayer_times`](GetMonthlyPrayerTimes) whenever the query involves:
 
 - *"Which prayer is next?"*
 - *"Am I still in time for Zohor?"*
@@ -46,4 +46,4 @@ By fetching the current UTC time first, the AI assistant can accurately compare 
 
 ## Related Tools
 
-- [`get_monthly_prayer_times`](get_monthly_prayer_times) — fetch the prayer schedule to compare against current time
+- [`get_monthly_prayer_times`](GetMonthlyPrayerTimes) — fetch the prayer schedule to compare against current time
