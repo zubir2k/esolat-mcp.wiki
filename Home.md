@@ -19,7 +19,7 @@ Data is sourced from **JAKIM** and **Aladhan** API, ensuring accuracy aligned wi
 
 ## 💡 Use Cases
 
-See the [Use Cases](use-cases.md) page for example queries, automation ideas, and integration patterns.
+See the [Use Cases](UseCases) page for example queries, automation ideas, and integration patterns.
 
 ---
 
