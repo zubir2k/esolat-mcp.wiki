@@ -72,7 +72,7 @@ Embed live prayer times into a home lab dashboard (e.g. Grafana, Home Assistant 
 
 ---
 
-## 🌐 Notes
+# 🌐 Notes
 
 - All timestamps are returned in **UTC (ISO 8601)**. Add `+08:00` for Malaysia Standard Time (MYT).
 - Location can be specified as a **plain string** (`"Kuala Lumpur"`) or as **GPS coordinates** — whichever is more convenient for your use case.
