@@ -10,10 +10,10 @@ Data is sourced from **JAKIM** and **Aladhan** API, ensuring accuracy aligned wi
 
 | Tool | Description |
 |---|---|
-| `get_current_time` [link](get_current_time.md) | Returns the current UTC server timestamp |
-| `get_monthly_prayer_times` [link](get_monthly_prayer_times.md) | Fetches full monthly prayer schedule for any location |
-| `get_yearly_islamic_events` [link](get_yearly_islamic_events.md) | Returns major Islamic calendar events for a given year |
-| `find_nearest_mosques` [link](find_nearest_mosques.md) | Finds verified masjid/surau near a location with navigation links |
+| `get_current_time` [link](GetCurrentTime) | Returns the current UTC server timestamp |
+| `get_monthly_prayer_times` [link](GetMonthlyPrayerTimes) | Fetches full monthly prayer schedule for any location |
+| `get_yearly_islamic_events` [link](GetYearlyIslamicEvents) | Returns major Islamic calendar events for a given year |
+| `find_nearest_mosques` [link](FindNearestMosques) | Finds verified masjid/surau near a location with navigation links |
 
 ---
 
