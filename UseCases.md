@@ -81,23 +81,7 @@ Get all major Islamic milestones for the year in a single call — useful for le
 
 ---
 
-## 6. Home Assistant Automation
-
-Pipe prayer times into Home Assistant to trigger smart home scenes at each waktu solat — dim lights, silence notifications, pause media.
-
-**Example automation flow:**
-1. Scheduled HA automation calls eSolat MCP at midnight to fetch the next day's prayer times
-2. Dynamic time triggers are set for each waktu
-3. At each prayer time: lights dim, TV pauses, phone goes to silent mode
-
-**Tools used:**
-- [`get_monthly_prayer_times`](GetMonthlyPrayerTimes)
-
-> 💡 eSolat MCP integrates natively with Home Assistant via the [homeassistant-esolattakwim](https://github.com/zubir2k/homeassistant-esolattakwim) custom component.
-
----
-
-## 7. n8n / Webhook Automation
+## 6. n8n / Webhook Automation
 
 Send prayer time reminders via WhatsApp, Telegram, or email — triggered by a scheduled n8n workflow that reads from eSolat MCP.
 
@@ -106,20 +90,6 @@ Send prayer time reminders via WhatsApp, Telegram, or email — triggered by a s
 2. Calls eSolat MCP → `get_monthly_prayer_times` for today
 3. Schedules n8n delay nodes for each prayer time
 4. Sends reminder via Evolution API (WhatsApp) or Telegram bot 15 minutes before each waktu
-
-**Tools used:**
-- [`get_monthly_prayer_times`](GetMonthlyPrayerTimes)
-- [`get_current_time`](GetCurrentTime)
-
----
-
-## 8. Dashboard Display
-
-Embed live prayer times into a home lab or office dashboard (Grafana, Home Assistant dashboard, custom web UI) by polling eSolat MCP periodically.
-
-**Example:**
-- Grafana panel showing today's full prayer schedule with countdown to next waktu
-- Home Assistant Lovelace card displaying current and upcoming prayer times
 
 **Tools used:**
 - [`get_monthly_prayer_times`](GetMonthlyPrayerTimes)
