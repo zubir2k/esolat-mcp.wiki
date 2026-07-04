@@ -56,7 +56,9 @@ Returns a list of mosque objects sorted by distance (nearest first).
 
 ## Notes
 
-- Results include both **masjids** (full mosques) and **suraus** (smaller prayer rooms/halls).
+- Results include both **masjids
+** and **surau
+**.
 - Waze links use `navigate=yes` — tapping the link will immediately start turn-by-turn navigation.
 - For real-time location queries (e.g. *"near me"*), pass GPS coordinates directly for the most accurate results.
 
