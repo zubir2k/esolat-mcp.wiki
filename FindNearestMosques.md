@@ -75,3 +75,24 @@ Returns a list of mosque objects sorted by distance (nearest first).
 
 - [`get_monthly_prayer_times`](GetMonthlyPrayerTimes) — pair with mosque finder to know both where to go and when to be there
 - [`get_current_time`](GetCurrentTime) — check current time to see which prayer is approaching
+
+---
+
+## Error Handling
+
+All errors are returned as a structured JSON object with a single `error` field.
+
+### Error Schema
+
+```json
+{ "error": "<human-readable message>" }
+```
+
+### Error Reference
+
+| Scenario | Error Message |
+|---|---|
+| No location provided | `"Provide either a location_name string or latitude/longitude coordinates."` |
+| Location name cannot be resolved | `"Location '<name>' could not be resolved. Try a different name or use coordinates."` |
+| OpenStreetMap geocoding unreachable | `"Location lookup failed: could not reach or parse OpenStreetMap data. Try again later."` |
+| General network failure | `"Network error while searching for mosques. Please try again later."` |

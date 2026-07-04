@@ -47,3 +47,11 @@ By fetching the current UTC time first, the AI assistant can accurately compare 
 ## Related Tools
 
 - [`get_monthly_prayer_times`](GetMonthlyPrayerTimes) — fetch the prayer schedule to compare against current time
+
+---
+
+## Error Handling
+
+`get_current_time` reads directly from the server clock and makes no external API calls, so it will **not** return a structured error under normal conditions.
+
+If the server itself is unreachable, the MCP client will receive a connection-level error rather than a structured response.

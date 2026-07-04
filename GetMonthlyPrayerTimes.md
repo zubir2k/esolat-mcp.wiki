@@ -85,3 +85,28 @@ Returns an array of daily prayer time objects for every day in the requested mon
 
 - [`get_current_time`](GetCurrentTime) — use first to get current UTC before comparing with prayer times
 - [`get_yearly_islamic_events`](GetYearlyIslamicEvents) — to identify which month Ramadan or other events fall in
+
+---
+
+## Error Handling
+
+All errors are returned as a structured JSON object with a single `error` field. The AI agent should check for this field before processing the response.
+
+### Error Schema
+
+```json
+{ "error": "<human-readable message>" }
+```
+
+### Error Reference
+
+| Scenario | Error Message |
+|---|---|
+| No location provided | `"Provide either a location_name string or latitude/longitude coordinates."` |
+| Location name cannot be resolved | `"Location '<name>' could not be resolved. Try a different name or use coordinates."` |
+| OpenStreetMap geocoding unreachable | `"Location lookup failed: could not reach or parse OpenStreetMap data. Try again later."` |
+| Malaysian prayer time API (WaktuSolat) unreachable | `"The Malaysian prayer time API (WaktuSolat) is currently unreachable. Please try again later."` |
+| Global prayer time API (Aladhan) unreachable | `"The global prayer time API (Aladhan) is currently unreachable. Please try again later."` |
+| General network failure | `"Network error while fetching prayer times. Please try again later."` |
+
+> ℹ️ **Data source routing:** Locations within Malaysia are resolved via the **WaktuSolat API (JAKIM)**. Locations outside Malaysia fall back to **Aladhan + OpenStreetMap** geocoding.

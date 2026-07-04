@@ -80,3 +80,28 @@ Returns a list of Islamic event objects for the requested year.
 ## Related Tools
 
 - [`get_monthly_prayer_times`](GetMonthlyPrayerTimes) — once you know which month an event falls in, fetch detailed prayer times for that month
+
+---
+
+## Error Handling
+
+All errors are returned as a structured JSON object with a single `error` field.
+
+### Error Schema
+
+```json
+{ "error": "<human-readable message>" }
+```
+
+### Error Reference
+
+| Scenario | Error Message |
+|---|---|
+| No location provided | `"Provide either a location_name string or latitude/longitude coordinates."` |
+| Location name cannot be resolved | `"Location '<name>' could not be resolved. Try a different name or use coordinates."` |
+| OpenStreetMap geocoding unreachable | `"Location lookup failed: could not reach or parse OpenStreetMap data. Try again later."` |
+| JAKIM Islamic events API unreachable | `"The JAKIM Islamic events API is currently unreachable. Please try again later."` |
+| Aladhan Islamic events API unreachable | `"The Aladhan Islamic events API is currently unreachable. Please try again later."` |
+| General network failure | `"Network error while fetching Islamic events. Please try again later."` |
+
+> ℹ️ **Data source routing:** Malaysia uses the **JAKIM takwim API**. Locations outside Malaysia fall back to **Aladhan + OpenStreetMap** geocoding.
