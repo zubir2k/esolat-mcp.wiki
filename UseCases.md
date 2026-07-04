@@ -106,6 +106,4 @@ Send prayer time reminders via WhatsApp, Telegram, or email — triggered by a s
 | Mosque navigation | `find_nearest_mosques` | `get_current_time` |
 | Ramadan planning | `get_yearly_islamic_events` | `get_monthly_prayer_times` |
 | Holiday planning | `get_yearly_islamic_events` | `get_current_time` |
-| HA automation | `get_monthly_prayer_times` | — |
 | n8n reminders | `get_monthly_prayer_times` | `get_current_time` |
-| Dashboard display | `get_monthly_prayer_times` | `get_current_time` |
