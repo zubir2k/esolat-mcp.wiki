@@ -1,6 +1,6 @@
 # 💡 Use Cases
 
-Practical examples of how **eSolat MCP** can be used in AI assistant queries, home automation, and developer integrations.
+Practical examples of how **eSolat MCP** can be used in AI assistant queries and agentic integrations.
 
 ---
 
