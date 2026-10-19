@@ -30,6 +30,8 @@ See the [Use Cases](UseCases) page for example queries, automation ideas, and in
 - Prayer times are **location-specific** — even within the same state, coordinates can yield slightly different results.
 - Islamic event dates follow **JAKIM's official takwim calendar** for Malaysia.
 
+[![esolat-mcp MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/zubir2k/esolat-mcp/badges/card.svg)](https://glama.ai/mcp/servers/zubir2k/esolat-mcp)
+
 ---
 
 ## 🔗 Links
